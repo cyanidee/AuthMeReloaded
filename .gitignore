@@ -113,3 +113,7 @@ nb-configuration.xml
 ### Git ###
 # Don't exclude the .gitignore itself
 !.gitignore
+
+# Python bytecode
+__pycache__/
+*.py[cod]
